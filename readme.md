@@ -1,4 +1,4 @@
-# RELATÃ“RIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
+# RELATÓRIO DE IMPLEMENTAÇÃO DE SERVIÇOS AWS
 
 Data: 2025-11-15
 Empresa: Abstergo Industries
@@ -28,7 +28,7 @@ Etapa 3:
 
 
 ## Conclusão
-A implementaÃ§Ã£o de ferramentas na empresa Milestone Pharmacies tem como esperado otimizar o custo com infraestrutura porque vai disponibilizar a capacidade adequada de acordo com
+A implementação de ferramentas na empresa Milestone Pharmacies tem como esperado otimizar o custo com infraestrutura porque vai disponibilizar a capacidade adequada de acordo com
 a demanda e possibilitar que o custo fixo atual com servidores on-premises seja eliminado. A adoção do banco de dados em rede privada, conectado aos servidores de aplicação, diminuirá
 a latência e vai aumentar a segurança dos dados. O Serviço de filas vai permitir que os servidores que ficam ativamente ligas para as integrações com terceiro sejam redefinidos para consumir
 somente as requisições das filas.
